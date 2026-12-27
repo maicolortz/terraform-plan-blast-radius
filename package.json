@@ -1,0 +1,35 @@
+{
+  "name": "terraform-plan-blast-radius",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for auditing Terraform plan JSON files for stateful resource destruction, AWS IAM wildcards, public S3/SG exposure, and SARIF output.",
+  "main": "src/index.js",
+  "bin": {
+    "terraform-plan-blast-radius": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "terraform",
+    "iac",
+    "blast-radius",
+    "aws-iam",
+    "devsecops",
+    "sarif",
+    "security",
+    "cloud",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/terraform-plan-auditor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/terraform-plan-blast-radius.git"
+  },
+  "dependencies": {}
+}
